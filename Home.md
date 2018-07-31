@@ -14,5 +14,5 @@ New functionalities can be added on the fly using **U-Fabrik Simulation** tools:
 * Trait Browser
 
 
-_Note:_
+_Note:_<br>
 _Icons from Dolphin and http://www.iconarchive.com/_
