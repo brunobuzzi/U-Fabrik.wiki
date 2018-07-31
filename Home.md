@@ -5,4 +5,12 @@
 
 Import a **XMI File** from **Enterprise Architect**, **Magic Draw**, **U Model** or **Visual Paradigm** and automatically create a Web Application for the imported **UML model**.
 
-New functionalities can be added on the fly using **U-Fabrik Simulation** tools.
+New functionalities can be added on the fly using **U-Fabrik Simulation** tools:
+* Idea Space
+* Virtual Machine Browser
+* UML Model Browser
+* UML Category Browser
+* UML Scripts
+* Trait Browser
+
+
