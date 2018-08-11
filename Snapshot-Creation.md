@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/snapshot-creation.png)
