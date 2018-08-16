@@ -23,7 +23,7 @@ This class structure must comply some requirements:
 <br>**Figure 3**<br>
 This figure show how the Import dialog elements are related to class diagram elements.
 In **Transition options** if "Start State Message" or "End State Message" have different name in the class diagram (in this case current and next) then those messages must implemented by simple answering the attribute:
-**TransitionDefinition**
+**TransitionDefinition**<br>
 `current`
 	`^start`
 ` current: anObject`
