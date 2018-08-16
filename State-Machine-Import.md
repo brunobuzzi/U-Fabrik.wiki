@@ -14,10 +14,10 @@ In order to perform a import follow the next steps (see figure 1):
 <br>**Figure 2**<br>
 Each element in the State Machine must be represented by a Class in the class diagram. The State Machine itself also must be represented by a Class.
 This class structure must comply some requirements:
-* All classes must have an attribute to describe its name.
-* State Machine class has a collection of Transitions (1 to N relation).
-* Transition class belong to one State Machine.
-* Transition class has two 1 to 1 relations with State class.
-* State class must have two boolean attributes (isInitial and isFinal).
+* All classes must have an attribute to describe its name.[in this case is name]
+* State Machine class has a collection of Transitions (1 to N relation). [in this case is StateMachineDefinition]
+* Transition class belong to one State Machine. [in this case is TransitionDefinition]
+* Transition class has two 1 to 1 relations with State class. [in this case current and next - but these names can be overriden with start and end for example (start is current and end is next)]
+* State class must have two boolean attributes (isInitial and isFinal). [in this case is StateDefinition]
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-01.png)
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-02.png)
