@@ -22,10 +22,8 @@ This class structure must comply some requirements:
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-01.png)
 <br>**Figure 3**<br>
 This figure show how the Import dialog elements are related to class diagram elements.
+![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-02.png)
+<br>**Figure 4**<br>
 In **Transition options** if "Start State Message" or "End State Message" have different name in the class diagram (in this case current and next) then those messages must implemented by simple answering the attribute:
 **TransitionDefinition**<br>
-`current
-	^start`<br>
-` current: anObject
-	start := anObject`
-![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-02.png)
+![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-04.png)
