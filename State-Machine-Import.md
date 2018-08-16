@@ -5,11 +5,19 @@ In order to perform a import follow the next steps (see figure 1):
 2. Create a State Machine Definition (Create).
 3. Select the State Machine to import form the list (State Machine List).
 4. Complete State Machine options.
-5. Complete Transitions options.
+5. Complete Transition options.
 6. Complete State options.
 7. Click Import.
 
-**Figure 1**
+**Figure 1**<br>
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-03.png)
+**Figure 2**<br>
+Each element in the State Machine must be represented by a Class in the class diagram. The State Machine itself also must be represented by a Class.
+This class structure must comply some requirements:
+* All classes must have an attribute to describe its name.
+* State Machine class has a collection of Transitions (1 to N relation).
+* Transition class belong to one State Machine.
+* Transition class has two 1 to 1 relations with State class.
+* State class must have two boolean attributes (isInitial and isFinal).
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-01.png)
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-02.png)
