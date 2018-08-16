@@ -20,4 +20,12 @@ This class structure must comply some requirements:
 * Transition class has two 1 to 1 relations with State class. [in this case current and next - but these names can be overriden with start and end for example (start is current and end is next)]
 * State class must have two boolean attributes (isInitial and isFinal). [in this case is StateDefinition]
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-01.png)
+<br>**Figure 3**<br>
+This figure show how the Import dialog elements are related to class diagram elements.
+In **Transition options** if "Start State Message" or "End State Message" have different name in the class diagram (in this case current and next) then those messages must implemented by simple answering the attribute:
+**TransitionDefinition**
+`current`
+	`^start`
+` current: anObject`
+	`start := anObject`
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-02.png)
