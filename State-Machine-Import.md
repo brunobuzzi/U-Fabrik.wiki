@@ -27,3 +27,8 @@ This figure show how the Import dialog elements are related to class diagram ele
 In **Transition options** if "Start State Message" or "End State Message" have different name in the class diagram (in this case current and next) then those messages must implemented by simple answering the corresponding attribute:<br>
 **TransitionDefinition**<br>
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-04.png)
+<br>
+# How the State Machine is Imported
+The **State Machine** is imported as instances of the selected classes.<br>
+![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-05.png)
+
