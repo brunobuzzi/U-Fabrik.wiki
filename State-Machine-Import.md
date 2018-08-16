@@ -11,7 +11,7 @@ In order to perform a import follow the next steps (see figure 1):
 
 **Figure 1**<br>
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-03.png)
-**Figure 2**<br>
+<br>**Figure 2**<br>
 Each element in the State Machine must be represented by a Class in the class diagram. The State Machine itself also must be represented by a Class.
 This class structure must comply some requirements:
 * All classes must have an attribute to describe its name.
