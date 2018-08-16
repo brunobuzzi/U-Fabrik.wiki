@@ -31,5 +31,5 @@ In **Transition options** if "Start State Message" or "End State Message" have d
 # How the State Machine is Imported
 The State Machine is imported as instances of the selected classes.
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-05.png)
-A group of convenience methods are created within "state machine category" to handle State Machine states and transitions. This includes method to the class that host the State Machine (in this case ForeignTransaction).
+A group of convenience methods are created within **"state machine"** category to handle **State Machine** **_states _**and **_transitions_**. This includes methods to the class that host the **State Machine** (in this case ForeignTransaction).
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-06.png)
