@@ -30,5 +30,5 @@ In **Transition options** if "Start State Message" or "End State Message" have d
 <br>
 #How the State Machine is Imported
 The **State Machine** is imported as instances of the selected classes.<br>
-![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-05.png)
+
 
