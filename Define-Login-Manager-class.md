@@ -4,7 +4,8 @@ In most cases is class like _User_, _Person_ or other class contained in the **U
 This class has to implement a special method named [getLoginMainObjectFor:password:].<br><br>
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/define-login-manager-class-01.png)<br>
 1. Define Login Manager Class
-2. Define special method [getLoginMainObjectFor:password:]
+2. Define special method [getLoginMainObjectFor:password:]<br>
+![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/define-login-manager-class-02.png)
 3. Create Global Objects to get from step 2).
 
 
