@@ -3,7 +3,7 @@
 
 **U-Fabrik** is a **UML Simulation Environment** inspired in [Dolphin](https://github.com/dolphinsmalltalk/Dolphin).
 
-Import a **XMI File** from **Enterprise Architect**, **Magic Draw**, **U Model** or **Visual Paradigm** and automatically create a Web Application for the imported **UML model**.<br><br>
+Import a **XMI File** from **Enterprise Architect**, **Magic Draw**, **U Model** or **Visual Paradigm** and automatically create a Web Application for the imported **UML model**.
 
 Table of Contents<br>
 **1. Architecture**<br>
