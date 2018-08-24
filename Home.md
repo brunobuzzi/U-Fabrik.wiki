@@ -7,20 +7,20 @@ Import a **XMI File** from **Enterprise Architect**, **Magic Draw**, **U Model**
 
 Table of Contents
 1. Architecture<br>
-[ 1.1. General Architecture](https://github.com/brunobuzzi/U-Fabrik/wiki/General-Architecture)
-[ 1.2. Virtual Machine message processing](https://github.com/brunobuzzi/U-Fabrik/wiki/Virtual-Machine-message-processing)
-[ 1.3. Execution Snapshot Creation](https://github.com/brunobuzzi/U-Fabrik/wiki/Snapshot-Creation)
-2. Local Web Server
- 2.1. Start local Web Server
-3. Simulation Environment
- 2.1. Import XMI file
- 2.2. Import State Machine
- 2.3. Idea Space
- 2.4. Virtual Machine Browser
- 2.5. UML Model Browser
- 2.6. UML Category Browser
- 2.7. UML Scripts
- 2.8. Trait Browser
+[ 1.1. General Architecture](https://github.com/brunobuzzi/U-Fabrik/wiki/General-Architecture)<br>
+[ 1.2. Virtual Machine message processing](https://github.com/brunobuzzi/U-Fabrik/wiki/Virtual-Machine-message-processing)<br>
+[ 1.3. Execution Snapshot Creation](https://github.com/brunobuzzi/U-Fabrik/wiki/Snapshot-Creation)<br>
+2. Local Web Server<br>
+ 2.1. Start local Web Server<br>
+3. Simulation Environment<br>
+ 2.1. Import XMI file<br>
+ 2.2. Import State Machine<br>
+ 2.3. Idea Space<br>
+ 2.4. Virtual Machine Browser<br>
+ 2.5. UML Model Browser<br>
+ 2.6. UML Category Browser<br>
+ 2.7. UML Scripts<br>
+ 2.8. Trait Browser<br>
 
 _Note:_<br>
 _Icons from Dolphin and http://www.iconarchive.com/_
