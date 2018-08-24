@@ -1,4 +1,5 @@
 # State Machine Import from UML Diagram
+![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/state-machine-00.png)
 **U-Fabrik** allow to import **State Machine** from **UML Case tools**. 
 In order to perform a import follow the next steps (see figure 1):
 1. Select the XMI file where the State Machine is defined (Open File).
