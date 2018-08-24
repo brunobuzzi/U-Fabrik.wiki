@@ -14,14 +14,14 @@ Table of Contents<br>
 [ 2.1. Start local Web Server](https://github.com/brunobuzzi/U-Fabrik/wiki/Start-Web-Server)<br>
 [ 2.2. Define Login Manager class](https://github.com/brunobuzzi/U-Fabrik/wiki/Define-Login-Manager-class)
 **3. Simulation Environment**<br>
-[ 2.1. Import XMI file](https://github.com/brunobuzzi/U-Fabrik/wiki/Import-XMI-file)<br>
-[ 2.2. Import State Machine](https://github.com/brunobuzzi/U-Fabrik/wiki/State-Machine-Import)<br>
- 2.3. Idea Space<br>
- 2.4. Virtual Machine Browser<br>
- 2.5. UML Model Browser<br>
- 2.6. UML Category Browser<br>
- 2.7. UML Scripts<br>
- 2.8. Trait Browser<br>
+[ 3.1. Import XMI file](https://github.com/brunobuzzi/U-Fabrik/wiki/Import-XMI-file)<br>
+[ 3.2. Import State Machine](https://github.com/brunobuzzi/U-Fabrik/wiki/State-Machine-Import)<br>
+ 3.3. Idea Space<br>
+ 3.4. Virtual Machine Browser<br>
+ 3.5. UML Model Browser<br>
+ 3.6. UML Category Browser<br>
+ 3.7. UML Scripts<br>
+ 3.8. Trait Browser<br>
 
 _Note:_<br>
 _Icons from Dolphin and http://www.iconarchive.com/_
