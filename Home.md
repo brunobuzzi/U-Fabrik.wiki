@@ -14,7 +14,7 @@ Table of Contents
  2.1. Start local Web Server<br>
 3. Simulation Environment<br>
  2.1. Import XMI file<br>
- 2.2. Import State Machine<br>
+[ 2.2. Import State Machine](https://github.com/brunobuzzi/U-Fabrik/wiki/State-Machine-Import)<br>
  2.3. Idea Space<br>
  2.4. Virtual Machine Browser<br>
  2.5. UML Model Browser<br>
