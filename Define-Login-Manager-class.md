@@ -6,6 +6,8 @@ This class has to implement a special method named [getLoginMainObjectFor:passwo
 1. Define Login Manager Class
 2. Define special method [getLoginMainObjectFor:password:]<br>
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/define-login-manager-class-02.png)
-3. Create Global Objects to get from step 2).
+3. Create Global Objects to get from step 2) <br>
+![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/define-login-manager-class-03.png)
+![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/define-login-manager-class-04.png)
 
 
