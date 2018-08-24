@@ -1,4 +1,4 @@
-Each **UML Class** has a collection of implementations to perform some behavior. Each **Implementation** is a (Abstract Syntax) **Tree** of **Nodes**. Each time a source of a implementation is compiled a **Tree** of **Nodes** is created for the **Implementation**.<br><br>
+Each **UML Class** has a collection of implementations to perform some behavior. Each **Implementation** is a/an (Abstract Syntax) **Tree** of **Nodes**. Each time a source of a implementation is compiled a **Tree** of **Nodes** is created for the **Implementation**.<br><br>
 
 When  **message** is sent to **anObject** then the **Virtual Machine**:<br>
 1. Fetch the Implementation to execute.<br>
