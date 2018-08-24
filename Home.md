@@ -12,7 +12,7 @@ Table of Contents<br>
 [ 1.3. Execution Snapshot Creation](https://github.com/brunobuzzi/U-Fabrik/wiki/Snapshot-Creation)<br>
 **2. Local Web Server**<br>
 [ 2.1. Start local Web Server](https://github.com/brunobuzzi/U-Fabrik/wiki/Start-Web-Server)<br>
-[ 2.2. Define Login Manager class](https://github.com/brunobuzzi/U-Fabrik/wiki/Define-Login-Manager-class)
+[ 2.2. Define Login Manager class](https://github.com/brunobuzzi/U-Fabrik/wiki/Define-Login-Manager-class)<br>
 **3. Simulation Environment**<br>
 [ 3.1. Import XMI file](https://github.com/brunobuzzi/U-Fabrik/wiki/Import-XMI-file)<br>
 [ 3.2. Import State Machine](https://github.com/brunobuzzi/U-Fabrik/wiki/State-Machine-Import)<br>
