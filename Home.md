@@ -17,12 +17,12 @@ Table of Contents<br>
 **3. Simulation Environment**<br>
 [ 3.1. Import XMI file](https://github.com/brunobuzzi/U-Fabrik/wiki/Import-XMI-file)<br>
 [ 3.2. Import State Machine](https://github.com/brunobuzzi/U-Fabrik/wiki/State-Machine-Import)<br>
- 3.3. Idea Space<br>
- 3.4. Virtual Machine Browser<br>
- 3.5. UML Model Browser<br>
- 3.6. UML Category Browser<br>
- 3.7. UML Scripts<br>
- 3.8. Trait Browser<br>
+[ 3.3. Virtual Machine Browser](https://github.com/brunobuzzi/U-Fabrik/wiki/Virtual-Machine-Browser)<br>
+[ 3.4. UML Model Browser](https://github.com/brunobuzzi/U-Fabrik/wiki/UML-Model-Browser)<br>
+[ 3.5. UML Category Browser](https://github.com/brunobuzzi/U-Fabrik/wiki/UML-Category-Browser)<br>
+[ 3.6. UML Scripts](https://github.com/brunobuzzi/U-Fabrik/wiki/UML-Scripts)<br>
+[ 3.7. Trait Browser](https://github.com/brunobuzzi/U-Fabrik/wiki/Trait-Browser)<br>
+[ 3.8. Idea Space](https://github.com/brunobuzzi/U-Fabrik/wiki/Idea-Space)<br>
 
 _Note:_<br>
 _Icons from Dolphin and http://www.iconarchive.com/_
