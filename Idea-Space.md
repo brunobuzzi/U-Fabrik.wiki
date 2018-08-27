@@ -1,1 +1,2 @@
-Idea Space
+This is a copy of **Dolphin Idea Space** and basically open a number of **UML tools** in the same **Container** pane.<br>
+![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/idea-space-01.png)
