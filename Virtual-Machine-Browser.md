@@ -1,2 +1,2 @@
-Virtual Machine Browser
+The **Virtual Machine Browser** is a tool to browse, display, change and add behavior to default **UML Virtual Machine**.
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/vm-browser-01.png)
