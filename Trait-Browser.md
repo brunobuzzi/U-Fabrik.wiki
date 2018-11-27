@@ -1,3 +1,3 @@
-The **Trait Browser** tool is used to add **_orthogonal behavior_** to **UML Classes**. For example when a **XMI** file is installed/imported the _**"UML Relatios Methods"**_ **Trait** is added to all classes in the **XMI** file.<br><br>
+The **Trait Browser** tool is used to add **_orthogonal behavior_** to **UML Classes**. For example when a **XMI** file is installed/imported the _**"UML Relations Methods"**_ **Trait** is added to all classes in the **XMI** file.<br><br>
 This **Trait** is used to automatically add behavior to relate classes based on the **UML Class Diagram**. So there is **no** need to create methods/implementations to relate classes based on the **UML Class Diagram** all needed methods are part of this **Trait**.<br>
 ![](https://raw.githubusercontent.com/brunobuzzi/U-Fabrik/master/wiki/traits-browser-01.png)
