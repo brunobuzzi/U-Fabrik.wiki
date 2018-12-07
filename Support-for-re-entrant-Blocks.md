@@ -1,14 +1,14 @@
 Now the **UML Virtual Machine** support **re-entrant Blocks** (true Closures).<br>
 For example Fibonacci:<br>
-`| fibonacci |
-fibonacci := [:n | 
-	(n = 0) 
-	ifTrue: [0] 
-	ifFalse: [(n = 1) 
-		ifTrue: [1] 
-		ifFalse: [(fibonacci value: n-1) + (fibonacci value: n-2)]]].
+`| fibonacci |`<br>
+`fibonacci := [:n | `<br>
+	`(n = 0) `<br>
+	`ifTrue: [0] `<br>
+	`ifFalse: [(n = 1) `<br>
+		`ifTrue: [1] `<br>
+		`ifFalse: [(fibonacci value: n-1) + (fibonacci value: n-2)]]].`<br>
 
-fibonacci value: 9.`
+`fibonacci value: 9.`<br>
 or Factorial:<br>
 `| factorial |`
 `factorial := [:n | `
