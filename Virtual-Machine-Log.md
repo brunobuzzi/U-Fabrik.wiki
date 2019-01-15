@@ -1,1 +1,1 @@
-Virtual Machine Log
+![](https://github.com/brunobuzzi/U-Fabrik/blob/master/wiki/vm-log.png)
