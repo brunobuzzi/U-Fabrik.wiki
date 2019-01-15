@@ -19,6 +19,7 @@ Import a **XMI File** from **Enterprise Architect**, **Magic Draw**, **U Model**
 [ 3.1. Import XMI file](https://github.com/brunobuzzi/U-Fabrik/wiki/Import-XMI-file)<br>
 [ 3.2. Import State Machine](https://github.com/brunobuzzi/U-Fabrik/wiki/State-Machine-Import)<br>
 [ 3.3. Virtual Machine Browser](https://github.com/brunobuzzi/U-Fabrik/wiki/Virtual-Machine-Browser)<br>
+   [ 3.3.1. Virtual Machine Log](https://github.com/brunobuzzi/U-Fabrik/wiki/Virtual-Machine-Browser)<br>
 [ 3.4. UML Model Browser](https://github.com/brunobuzzi/U-Fabrik/wiki/UML-Model-Browser)<br>
 [ 3.5. UML Category Browser](https://github.com/brunobuzzi/U-Fabrik/wiki/UML-Category-Browser)<br>
 [ 3.6. UML Scripts](https://github.com/brunobuzzi/U-Fabrik/wiki/UML-Scripts)<br>
